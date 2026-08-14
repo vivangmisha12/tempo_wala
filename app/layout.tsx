@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   title: "टेम्पो वाला — हर रास्ते का साथी",
   description:
     "हर सुबह, हर गली, हर मोड़ पर — टेम्पो वाला। एक सिनेमाई सफर, भारत की सड़कों की धड़कन के साथ।",
+  icons: {
+    icon: "/assets/audio/download (31).jpg",
+  },
 };
 
 import { Analytics } from "@vercel/analytics/react";
